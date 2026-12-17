@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+
+# The lectures never go on GitHub
+audio/*
+transcripts/*
+notes/*
+!audio/.gitkeep
+!transcripts/.gitkeep
+!notes/.gitkeep
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.mkv
+*.docx
+*.pdf
